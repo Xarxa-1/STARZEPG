@@ -3,66 +3,65 @@
   <channel id="starz-stz1">
     <display-name>STARZ STZ1</display-name>
   </channel>
-  <programme start="20261201041600 +0100" stop="20261201060100 +0100" channel="starz-stz1">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
-  </programme>
-  <programme start="20261201060100 +0100" stop="20261201073800 +0100" channel="starz-stz1">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
-  </programme>
-  <programme start="20261201073800 +0100" stop="20261201092500 +0100" channel="starz-stz1">
-    <title lang="en">A Bad Moms Christmas</title>
-    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
-  </programme>
-  <programme start="20261201092500 +0100" stop="20261201104600 +0100" channel="starz-stz1">
-    <title lang="en">Resurrection Road</title>
-    <desc lang="en">Six soldiers infiltrate a Confederate fort in Arkansas, but their mission takes a chilling turn when they uncover a dark, sinister secret.</desc>
-  </programme>
-  <programme start="20261201104600 +0100" stop="20261201123000 +0100" channel="starz-stz1">
-    <title lang="en">There's Something In The Barn</title>
-    <desc lang="en">A family inherits a remote Norwegian estate, unaware a deadly barn elf lurks there, ready to defend its land from outsiders.</desc>
-  </programme>
-  <programme start="20261201123000 +0100" stop="20261201141500 +0100" channel="starz-stz1">
-    <title lang="en">Alex Cross</title>
-    <desc lang="en">A detective faces his darkest case yet: a lethal assassin who tortures victims and tests every limit of his resolve, morality, and physical endurance.</desc>
-  </programme>
-  <programme start="20261201141500 +0100" stop="20261201160700 +0100" channel="starz-stz1">
-    <title lang="en">Forgetting Sarah Marshall</title>
-    <desc lang="en">Dumped by his TV star girlfriend for a rock star, a musician takes a Hawaiian vacation to move on, only to find his ex at the same resort.</desc>
-  </programme>
-  <programme start="20261201160700 +0100" stop="20261201174800 +0100" channel="starz-stz1">
-    <title lang="en">Love, Brooklyn</title>
-    <desc lang="en">Three Brooklynites navigate love, friendship, and careers against the rapidly changing landscape of their beloved city.</desc>
-  </programme>
-  <programme start="20261201174800 +0100" stop="20261201194600 +0100" channel="starz-stz1">
-    <title lang="en">Atomic Blonde</title>
-    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
-  </programme>
-  <programme start="20261201194600 +0100" stop="20261201213100 +0100" channel="starz-stz1">
-    <title lang="en">Alex Cross</title>
-    <desc lang="en">A detective faces his darkest case yet: a lethal assassin who tortures victims and tests every limit of his resolve, morality, and physical endurance.</desc>
-  </programme>
-  <programme start="20261201213100 +0100" stop="20261201232500 +0100" channel="starz-stz1">
-    <title lang="en">Forgetting Sarah Marshall</title>
-    <desc lang="en">Dumped by his TV star girlfriend for a rock star, a musician takes a Hawaiian vacation to move on, only to find his ex at the same resort.</desc>
-  </programme>
-  <programme start="20261201232500 +0100" stop="20261202010500 +0100" channel="starz-stz1">
-    <title lang="en">Love, Brooklyn</title>
-    <desc lang="en">Three Brooklynites navigate love, friendship, and careers against the rapidly changing landscape of their beloved city.</desc>
-  </programme>
-  <programme start="20261202010500 +0100" stop="20261202030100 +0100" channel="starz-stz1">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
-  </programme>
-  <programme start="20261202030100 +0100" stop="20261202044000 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
   <programme start="20261202044000 +0100" stop="20261202063500 +0100" channel="starz-stz1">
     <title lang="en">The Furious</title>
     <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
 </desc>
+  </programme>
+  <programme start="20261202063500 +0100" stop="20261202082300 +0100" channel="starz-stz1">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261202082300 +0100" stop="20261202102300 +0100" channel="starz-stz1">
+    <title lang="en">Atomic Blonde</title>
+    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
+  </programme>
+  <programme start="20261202102300 +0100" stop="20261202121100 +0100" channel="starz-stz1">
+    <title lang="en">The Bounce Back</title>
+    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
+  </programme>
+  <programme start="20261202121100 +0100" stop="20261202135000 +0100" channel="starz-stz1">
+    <title lang="en">Home Again</title>
+    <desc lang="en">A single mother in Los Angeles experiences an unexpected twist in her life when she invites three young men to live with her.</desc>
+  </programme>
+  <programme start="20261202135000 +0100" stop="20261202152600 +0100" channel="starz-stz1">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
+  </programme>
+  <programme start="20261202152600 +0100" stop="20261202165500 +0100" channel="starz-stz1">
+    <title lang="en">Make or Bake Christmas</title>
+    <desc lang="en">A young woman goes undercover to acquire a Christmas bakery, and unexpectedly falls for its owner.</desc>
+  </programme>
+  <programme start="20261202165500 +0100" stop="20261202182600 +0100" channel="starz-stz1">
+    <title lang="en">When Christmas Was Young</title>
+    <desc lang="en">A music manager desperately seeking a hit song falls for a former singer-songwriter while trying to secure the rights to her old Christmas track.</desc>
+  </programme>
+  <programme start="20261202182600 +0100" stop="20261202200500 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261202200500 +0100" stop="20261202221500 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261202221500 +0100" stop="20261203000000 +0100" channel="starz-stz1">
+    <title lang="en">The Bounce Back</title>
+    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
+  </programme>
+  <programme start="20261203000000 +0100" stop="20261203012200 +0100" channel="starz-stz1">
+    <title lang="en">Welcome to Sudden Death</title>
+    <desc lang="en">When terrorists take a packed arena and kidnap his daughter, an ex-special forces security guard races against the clock to save everyone inside.</desc>
+  </programme>
+  <programme start="20261203012200 +0100" stop="20261203030000 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261203030000 +0100" stop="20261203051000 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261203051000 +0100" stop="20261203064500 +0100" channel="starz-stz1">
+    <title lang="en">The Strangers: Chapter 3</title>
+    <desc lang="en">As the killers’ mythology grows darker, Maya is dragged deeper into their cycle of terror and forced toward a final confrontation she can’t outrun.</desc>
   </programme>
 </tv>
