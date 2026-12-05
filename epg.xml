@@ -3,68 +3,76 @@
   <channel id="starz-stz1">
     <display-name>STARZ STZ1</display-name>
   </channel>
-  <programme start="20261204055000 +0100" stop="20261204073100 +0100" channel="starz-stz1">
-    <title lang="en">In Too Deep</title>
-    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
-  </programme>
-  <programme start="20261204073100 +0100" stop="20261204084500 +0100" channel="starz-stz1">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261204084500 +0100" stop="20261204104500 +0100" channel="starz-stz1">
-    <title lang="en">Marshall</title>
-    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
-  </programme>
-  <programme start="20261204104500 +0100" stop="20261204123100 +0100" channel="starz-stz1">
-    <title lang="en">Unexpected Christmas</title>
-    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
-  </programme>
-  <programme start="20261204123100 +0100" stop="20261204140500 +0100" channel="starz-stz1">
-    <title lang="en">Fist Fight</title>
-    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
-  </programme>
-  <programme start="20261204140500 +0100" stop="20261204154300 +0100" channel="starz-stz1">
-    <title lang="en">Alarum</title>
-    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
-  </programme>
-  <programme start="20261204154300 +0100" stop="20261204174500 +0100" channel="starz-stz1">
-    <title lang="en">Marshall</title>
-    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
-  </programme>
-  <programme start="20261204174500 +0100" stop="20261204191500 +0100" channel="starz-stz1">
-    <title lang="en">Motives</title>
-    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
-  </programme>
-  <programme start="20261204191500 +0100" stop="20261204205500 +0100" channel="starz-stz1">
-    <title lang="en">In Too Deep</title>
-    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
-  </programme>
-  <programme start="20261204205500 +0100" stop="20261204223100 +0100" channel="starz-stz1">
-    <title lang="en">Alarum</title>
-    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
-  </programme>
-  <programme start="20261204223100 +0100" stop="20261205001000 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261205001000 +0100" stop="20261205020100 +0100" channel="starz-stz1">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261205020100 +0100" stop="20261205031500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261205031500 +0100" stop="20261205042800 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261205042800 +0100" stop="20261205054000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
   <programme start="20261205054000 +0100" stop="20261205065300 +0100" channel="starz-stz1">
     <title lang="en">S3 E2 - Monster</title>
     <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261205065300 +0100" stop="20261205080400 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261205080400 +0100" stop="20261205091500 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261205091500 +0100" stop="20261205102600 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261205102600 +0100" stop="20261205114100 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261205114100 +0100" stop="20261205131000 +0100" channel="starz-stz1">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  </programme>
+  <programme start="20261205131000 +0100" stop="20261205145600 +0100" channel="starz-stz1">
+    <title lang="en">The Bounce Back</title>
+    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
+  </programme>
+  <programme start="20261205145600 +0100" stop="20261205163500 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261205163500 +0100" stop="20261205174700 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261205174700 +0100" stop="20261205190000 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261205190000 +0100" stop="20261205205000 +0100" channel="starz-stz1">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
+  </programme>
+  <programme start="20261205205000 +0100" stop="20261205230000 +0100" channel="starz-stz1">
+    <title lang="en">Inside Man</title>
+    <desc lang="en">A police detective, a bank robber, and a broker enter high-stakes negotiations after the criminal's brilliant heist spirals into a hostage situation.</desc>
+  </programme>
+  <programme start="20261205230000 +0100" stop="20261206001200 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261206001200 +0100" stop="20261206012500 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261206012500 +0100" stop="20261206030000 +0100" channel="starz-stz1">
+    <title lang="en">Splash City</title>
+    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
+  </programme>
+  <programme start="20261206030000 +0100" stop="20261206041400 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261206041400 +0100" stop="20261206052700 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261206052700 +0100" stop="20261206064100 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
 </tv>
