@@ -3,77 +3,65 @@
   <channel id="starz-stz1">
     <display-name>STARZ STZ1</display-name>
   </channel>
-  <programme start="20261207054000 +0100" stop="20261207065300 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261207065300 +0100" stop="20261207080700 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261207080700 +0100" stop="20261207092000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261207092000 +0100" stop="20261207104500 +0100" channel="starz-stz1">
-    <title lang="en">Sex-Positive</title>
-    <desc lang="en">Virginia dives into sexual freedom after moving in with a lively group of polyamorous party animals. The one rule: no falling in love.</desc>
-  </programme>
-  <programme start="20261207104500 +0100" stop="20261207115500 +0100" channel="starz-stz1">
-    <title lang="en">A Christmas Scam</title>
-    <desc lang="en">An R&amp;B singer’s Christmas concert is threatened by missing money, a trusted friend’s betrayal and a family secret that could change everything.</desc>
-  </programme>
-  <programme start="20261207115500 +0100" stop="20261207132000 +0100" channel="starz-stz1">
-    <title lang="en">Bulletproof</title>
-    <desc lang="en">Former best friends on opposite sides of the law are forced to team up when a drug kingpin targets them both, sending the reluctant pair on the run.</desc>
-  </programme>
-  <programme start="20261207132000 +0100" stop="20261207145000 +0100" channel="starz-stz1">
-    <title lang="en">A Husband for Christmas</title>
-    <desc lang="en">Two co-workers agree to a loveless marriage of convenience, but as they become acquainted, an unrealized chemistry grows between them.</desc>
-  </programme>
-  <programme start="20261207145000 +0100" stop="20261207164000 +0100" channel="starz-stz1">
-    <title lang="en">A Lot Like Love</title>
-    <desc lang="en">A young couple spark on their first meeting, but decide to pass - except they keep running into one another before fanning the flames of love.</desc>
-  </programme>
-  <programme start="20261207164000 +0100" stop="20261207174500 +0100" channel="starz-stz1">
-    <title lang="en">S8 E1 - Soul of a Rebel</title>
-    <desc lang="en">After discovering a devastating truth, Jamie takes Claire home to the Ridge, where a surprise awaits them.</desc>
-  </programme>
-  <programme start="20261207174500 +0100" stop="20261207184700 +0100" channel="starz-stz1">
-    <title lang="en">S8 E2 - Prophecies</title>
-    <desc lang="en">When a violent tragedy shakes the Ridge, the Frasers must lean on their new tenants to make the community whole again.</desc>
-  </programme>
-  <programme start="20261207184700 +0100" stop="20261207202500 +0100" channel="starz-stz1">
-    <title lang="en">Juice</title>
-    <desc lang="en">Four urban teens become entangled in their quest for power and happiness, which they call &quot;the juice.&quot;</desc>
-  </programme>
-  <programme start="20261207202500 +0100" stop="20261207222500 +0100" channel="starz-stz1">
-    <title lang="en">Ant-Man</title>
-    <desc lang="en">From Marvel: Looking for a new start, master thief Scott Lang is approached by Dr. Pym, creator of a technology that can shrink a man to insect size.</desc>
-  </programme>
-  <programme start="20261207222500 +0100" stop="20261207235000 +0100" channel="starz-stz1">
-    <title lang="en">Bulletproof</title>
-    <desc lang="en">Former best friends on opposite sides of the law are forced to team up when a drug kingpin targets them both, sending the reluctant pair on the run.</desc>
-  </programme>
-  <programme start="20261207235000 +0100" stop="20261208013000 +0100" channel="starz-stz1">
-    <title lang="en">Bulletproof 2</title>
-    <desc lang="en">Agent Carter impersonates the crook who once shot him, teaming up with him to survive a botched cartel deal and stop a laundering scheme.</desc>
-  </programme>
-  <programme start="20261208013000 +0100" stop="20261208030100 +0100" channel="starz-stz1">
-    <title lang="en">Lucy</title>
-    <desc lang="en">A dangerous substance unlocks 100% of a Lucy's brain capacity, transforming her into a merciless, highly evolved warrior out for revenge.</desc>
-  </programme>
-  <programme start="20261208030100 +0100" stop="20261208041500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261208041500 +0100" stop="20261208052500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
   <programme start="20261208052500 +0100" stop="20261208072200 +0100" channel="starz-stz1">
     <title lang="en">The Furious</title>
     <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
 </desc>
+  </programme>
+  <programme start="20261208072200 +0100" stop="20261208085500 +0100" channel="starz-stz1">
+    <title lang="en">Lucy</title>
+    <desc lang="en">A dangerous substance unlocks 100% of a Lucy's brain capacity, transforming her into a merciless, highly evolved warrior out for revenge.</desc>
+  </programme>
+  <programme start="20261208085500 +0100" stop="20261208111000 +0100" channel="starz-stz1">
+    <title lang="en">Hostiles</title>
+    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
+  </programme>
+  <programme start="20261208111000 +0100" stop="20261208131100 +0100" channel="starz-stz1">
+    <title lang="en">Ant-Man</title>
+    <desc lang="en">From Marvel: Looking for a new start, master thief Scott Lang is approached by Dr. Pym, creator of a technology that can shrink a man to insect size.</desc>
+  </programme>
+  <programme start="20261208131100 +0100" stop="20261208145100 +0100" channel="starz-stz1">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  </programme>
+  <programme start="20261208145100 +0100" stop="20261208164000 +0100" channel="starz-stz1">
+    <title lang="en">Pixels</title>
+    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  </programme>
+  <programme start="20261208164000 +0100" stop="20261208174200 +0100" channel="starz-stz1">
+    <title lang="en">S8 E3 - Abies Fraseri</title>
+    <desc lang="en">A new neighbor relies on the Frasers for help, and Jamie exposes a false ally. William looks into the mysterious circumstances of his cousin's death.</desc>
+  </programme>
+  <programme start="20261208174200 +0100" stop="20261208184300 +0100" channel="starz-stz1">
+    <title lang="en">S8 E4 - Muskets, Liberty, and Sauerkraut</title>
+    <desc lang="en">The Frasers and the MacKenzies prepare for battle. The Murrays are met with an impossible choice for their young family.</desc>
+  </programme>
+  <programme start="20261208184300 +0100" stop="20261208203000 +0100" channel="starz-stz1">
+    <title lang="en">Ted</title>
+    <desc lang="en">A man whose childhood wish brought his foul-mouthed teddy bear to life must choose between his magical best friend and his long-term girlfriend.</desc>
+  </programme>
+  <programme start="20261208203000 +0100" stop="20261208220200 +0100" channel="starz-stz1">
+    <title lang="en">Lucy</title>
+    <desc lang="en">A dangerous substance unlocks 100% of a Lucy's brain capacity, transforming her into a merciless, highly evolved warrior out for revenge.</desc>
+  </programme>
+  <programme start="20261208220200 +0100" stop="20261208234000 +0100" channel="starz-stz1">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
+  </programme>
+  <programme start="20261208234000 +0100" stop="20261209012000 +0100" channel="starz-stz1">
+    <title lang="en">Role Models</title>
+    <desc lang="en">As the world's least-likely mentors, Danny and Wheeler must put aside their party boy ways in order to give two foul-mouthed kids invaluable wisdom.</desc>
+  </programme>
+  <programme start="20261209012000 +0100" stop="20261209030100 +0100" channel="starz-stz1">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  </programme>
+  <programme start="20261209030100 +0100" stop="20261209045000 +0100" channel="starz-stz1">
+    <title lang="en">Ted</title>
+    <desc lang="en">A man whose childhood wish brought his foul-mouthed teddy bear to life must choose between his magical best friend and his long-term girlfriend.</desc>
+  </programme>
+  <programme start="20261209045000 +0100" stop="20261209064900 +0100" channel="starz-stz1">
+    <title lang="en">Ted 2</title>
+    <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
   </programme>
 </tv>
