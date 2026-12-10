@@ -3,64 +3,68 @@
   <channel id="starz-stz1">
     <display-name>STARZ STZ1</display-name>
   </channel>
-  <programme start="20261209045000 +0100" stop="20261209064900 +0100" channel="starz-stz1">
-    <title lang="en">Ted 2</title>
-    <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
-  </programme>
-  <programme start="20261209064900 +0100" stop="20261209082200 +0100" channel="starz-stz1">
-    <title lang="en">The Mortician</title>
-    <desc lang="en">A solitary mortician's life is turned upside down when a boy shows up at his doorstep after witnessing his mother's murder.</desc>
-  </programme>
-  <programme start="20261209082200 +0100" stop="20261209100000 +0100" channel="starz-stz1">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
-  </programme>
-  <programme start="20261209105000 +0100" stop="20261209130700 +0100" channel="starz-stz1">
-    <title lang="en">Hostiles</title>
-    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
-  </programme>
-  <programme start="20261209130700 +0100" stop="20261209144000 +0100" channel="starz-stz1">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
-  </programme>
-  <programme start="20261209144000 +0100" stop="20261209161100 +0100" channel="starz-stz1">
-    <title lang="en">Must Love Christmas</title>
-    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
-  </programme>
-  <programme start="20261209161100 +0100" stop="20261209171000 +0100" channel="starz-stz1">
-    <title lang="en">S8 E5 - Send for the Devil</title>
-    <desc lang="en">With the Siege of Savannah raging nearby, Brianna and Roger find themselves on opposite sides of the conflict. Jamie confronts his demons at Lodge.</desc>
-  </programme>
-  <programme start="20261209171000 +0100" stop="20261209181300 +0100" channel="starz-stz1">
-    <title lang="en">S8 E6 - Blessed Are the Merciful</title>
-    <desc lang="en">The Frasers and the MacKenzies recover after battle. Ian and Rachel meet someone who they hope can help them find Emily.</desc>
-  </programme>
-  <programme start="20261209181300 +0100" stop="20261209195100 +0100" channel="starz-stz1">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
-  </programme>
-  <programme start="20261209195100 +0100" stop="20261209213100 +0100" channel="starz-stz1">
-    <title lang="en">Home Again</title>
-    <desc lang="en">A single mother in Los Angeles experiences an unexpected twist in her life when she invites three young men to live with her.</desc>
-  </programme>
-  <programme start="20261209213100 +0100" stop="20261209234000 +0100" channel="starz-stz1">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
-  </programme>
-  <programme start="20261209234000 +0100" stop="20261210011300 +0100" channel="starz-stz1">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
-  </programme>
-  <programme start="20261210011300 +0100" stop="20261210030000 +0100" channel="starz-stz1">
-    <title lang="en">Unexpected Christmas</title>
-    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
-  </programme>
-  <programme start="20261210030000 +0100" stop="20261210043600 +0100" channel="starz-stz1">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
-  </programme>
   <programme start="20261210043600 +0100" stop="20261210064200 +0100" channel="starz-stz1">
     <title lang="en">Gridiron Gang</title>
     <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  </programme>
+  <programme start="20261210064200 +0100" stop="20261210085400 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261210085400 +0100" stop="20261210101500 +0100" channel="starz-stz1">
+    <title lang="en">Welcome to Sudden Death</title>
+    <desc lang="en">When terrorists take a packed arena and kidnap his daughter, an ex-special forces security guard races against the clock to save everyone inside.</desc>
+  </programme>
+  <programme start="20261210101500 +0100" stop="20261210122100 +0100" channel="starz-stz1">
+    <title lang="en">Gridiron Gang</title>
+    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  </programme>
+  <programme start="20261210122100 +0100" stop="20261210143100 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261210143100 +0100" stop="20261210161000 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261210161000 +0100" stop="20261210171300 +0100" channel="starz-stz1">
+    <title lang="en">S8 E7 - Evidence of Things Not Seen</title>
+    <desc lang="en">Jamie and Claire search for answers regarding a past tragedy that once threatened to tear them apart.</desc>
+  </programme>
+  <programme start="20261210171300 +0100" stop="20261210181100 +0100" channel="starz-stz1">
+    <title lang="en">S8 E8 - In the Forest</title>
+    <desc lang="en">Claire and Jamie receive an unexpected visitor on the Ridge.</desc>
+  </programme>
+  <programme start="20261210181100 +0100" stop="20261210194100 +0100" channel="starz-stz1">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  </programme>
+  <programme start="20261210194100 +0100" stop="20261210211600 +0100" channel="starz-stz1">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261210211600 +0100" stop="20261210232600 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261210232600 +0100" stop="20261211010000 +0100" channel="starz-stz1">
+    <title lang="en">Fist Fight</title>
+    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
+  </programme>
+  <programme start="20261211010000 +0100" stop="20261211023000 +0100" channel="starz-stz1">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  </programme>
+  <programme start="20261211023000 +0100" stop="20261211040500 +0100" channel="starz-stz1">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261211040500 +0100" stop="20261211051900 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261211051900 +0100" stop="20261211063200 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
 </tv>
