@@ -3,76 +3,71 @@
   <channel id="starz-stz1">
     <display-name>STARZ STZ1</display-name>
   </channel>
-  <programme start="20261211051900 +0100" stop="20261211063200 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261212050500 +0100" stop="20261212060900 +0100" channel="starz-stz1">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
   </programme>
-  <programme start="20261211063200 +0100" stop="20261211081900 +0100" channel="starz-stz1">
-    <title lang="en">12 Baes of Christmas</title>
-    <desc lang="en">Following a painful split from her longtime partner, a woman plunges into the online dating world, determined to find a partner for the holidays.</desc>
-  </programme>
-  <programme start="20261211081900 +0100" stop="20261211093000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261211093000 +0100" stop="20261211110900 +0100" channel="starz-stz1">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20261211110900 +0100" stop="20261211122000 +0100" channel="starz-stz1">
-    <title lang="en">A Christmas Scam</title>
-    <desc lang="en">An R&amp;B singer’s Christmas concert is threatened by missing money, a trusted friend’s betrayal and a family secret that could change everything.</desc>
-  </programme>
-  <programme start="20261211122000 +0100" stop="20261211135000 +0100" channel="starz-stz1">
-    <title lang="en">When Christmas Was Young</title>
-    <desc lang="en">A music manager desperately seeking a hit song falls for a former singer-songwriter while trying to secure the rights to her old Christmas track.</desc>
-  </programme>
-  <programme start="20261211135000 +0100" stop="20261211153000 +0100" channel="starz-stz1">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20261211153000 +0100" stop="20261211162500 +0100" channel="starz-stz1">
-    <title lang="en">S8 E9 - Pharos</title>
-    <desc lang="en">Political threats come to a head when an old friend of Claire and Jamie's goes missing.</desc>
-  </programme>
-  <programme start="20261211162500 +0100" stop="20261211173700 +0100" channel="starz-stz1">
-    <title lang="en">S8 E10 - And the World Was All Around Us</title>
-    <desc lang="en">In the series finale of &quot;Outlander,&quot; Jamie and Claire must protect the home that they've made for themselves and trust in the love that binds them.</desc>
-  </programme>
-  <programme start="20261211173700 +0100" stop="20261211200000 +0100" channel="starz-stz1">
+  <programme start="20261212060900 +0100" stop="20261212083300 +0100" channel="starz-stz1">
     <title lang="en">The Talented Mr. Ripley</title>
     <desc lang="en">Tom Ripley travels to Italy to bring home a wealthy heir, but his fascination with Dickie Greenleaf's life soon grows into a dangerous obsession.</desc>
   </programme>
-  <programme start="20261211200000 +0100" stop="20261211215500 +0100" channel="starz-stz1">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
-  </programme>
-  <programme start="20261211215500 +0100" stop="20261211233500 +0100" channel="starz-stz1">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20261211233500 +0100" stop="20261212004700 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261212004700 +0100" stop="20261212020000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261212020000 +0100" stop="20261212030100 +0100" channel="starz-stz1">
+  <programme start="20261212083300 +0100" stop="20261212093700 +0100" channel="starz-stz1">
     <title lang="en">S3 E3 - A Dance with Chance</title>
     <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
   </programme>
-  <programme start="20261212030100 +0100" stop="20261212040300 +0100" channel="starz-stz1">
+  <programme start="20261212093700 +0100" stop="20261212104100 +0100" channel="starz-stz1">
     <title lang="en">S3 E3 - A Dance with Chance</title>
     <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
   </programme>
-  <programme start="20261212040300 +0100" stop="20261212050500 +0100" channel="starz-stz1">
+  <programme start="20261212104100 +0100" stop="20261212122100 +0100" channel="starz-stz1">
+    <title lang="en">Collide</title>
+    <desc lang="en">A desperate man races against time to save his captive girlfriend from a vengeful drug lord.</desc>
+  </programme>
+  <programme start="20261212122100 +0100" stop="20261212141100 +0100" channel="starz-stz1">
+    <title lang="en">The Fast and the Furious</title>
+    <desc lang="en">A young L.A. cop goes undercover to infiltrate a gang of street racers who operate a hijacking ring - but what will happen when his cover gets blown?</desc>
+  </programme>
+  <programme start="20261212141100 +0100" stop="20261212160000 +0100" channel="starz-stz1">
+    <title lang="en">Pixels</title>
+    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  </programme>
+  <programme start="20261212160000 +0100" stop="20261212173500 +0100" channel="starz-stz1">
+    <title lang="en">Trouble Man</title>
+    <desc lang="en">A PI gets hired to find a missing R&amp;B star and accidentally uncovers a larger conspiracy, forcing him to question those around him and his own past.</desc>
+  </programme>
+  <programme start="20261212173500 +0100" stop="20261212190700 +0100" channel="starz-stz1">
+    <title lang="en">Serendipity</title>
+    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
+  </programme>
+  <programme start="20261212190700 +0100" stop="20261212201000 +0100" channel="starz-stz1">
     <title lang="en">S3 E3 - A Dance with Chance</title>
     <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
   </programme>
-  <programme start="20261212050500 +0100" stop="20261212060900 +0100" channel="starz-stz1">
+  <programme start="20261212201000 +0100" stop="20261212220000 +0100" channel="starz-stz1">
+    <title lang="en">The Fast and the Furious</title>
+    <desc lang="en">A young L.A. cop goes undercover to infiltrate a gang of street racers who operate a hijacking ring - but what will happen when his cover gets blown?</desc>
+  </programme>
+  <programme start="20261212220000 +0100" stop="20261213000600 +0100" channel="starz-stz1">
+    <title lang="en">Notorious</title>
+    <desc lang="en">Biggie rises from Brooklyn to rap fame, juggling family, fame, and controversy to become one of hip-hop's greatest MCs.</desc>
+  </programme>
+  <programme start="20261213000600 +0100" stop="20261213010700 +0100" channel="starz-stz1">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261213010700 +0100" stop="20261213030000 +0100" channel="starz-stz1">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
+  </programme>
+  <programme start="20261213030000 +0100" stop="20261213040400 +0100" channel="starz-stz1">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261213040400 +0100" stop="20261213055000 +0100" channel="starz-stz1">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261213055000 +0100" stop="20261213065500 +0100" channel="starz-stz1">
     <title lang="en">S3 E3 - A Dance with Chance</title>
     <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
   </programme>
