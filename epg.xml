@@ -3,72 +3,62 @@
   <channel id="starz-stz1">
     <display-name>STARZ STZ1</display-name>
   </channel>
-  <programme start="20261214051200 +0100" stop="20261214065100 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261214065100 +0100" stop="20261214075500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214075500 +0100" stop="20261214093200 +0100" channel="starz-stz1">
-    <title lang="en">Motives 2: Retribution</title>
-    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
-  </programme>
-  <programme start="20261214093200 +0100" stop="20261214103600 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214103600 +0100" stop="20261214123000 +0100" channel="starz-stz1">
-    <title lang="en">Repo Men</title>
-    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
-  </programme>
-  <programme start="20261214123000 +0100" stop="20261214140000 +0100" channel="starz-stz1">
-    <title lang="en">Wrapped Up in Christmas</title>
-    <desc lang="en">A cynical mall manager must close struggling stores for Christmas, but unknowingly falls for the substitute mall Santa hired to decorate the mall.</desc>
-  </programme>
-  <programme start="20261214140000 +0100" stop="20261214160200 +0100" channel="starz-stz1">
-    <title lang="en">Marshall</title>
-    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
-  </programme>
-  <programme start="20261214160200 +0100" stop="20261214174000 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261214174000 +0100" stop="20261214184400 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214184400 +0100" stop="20261214202800 +0100" channel="starz-stz1">
-    <title lang="en">Sin City: A Dame To Kill For</title>
-    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
-  </programme>
-  <programme start="20261214202800 +0100" stop="20261214222100 +0100" channel="starz-stz1">
-    <title lang="en">Repo Men</title>
-    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
-  </programme>
-  <programme start="20261214222100 +0100" stop="20261214232500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214232500 +0100" stop="20261215012200 +0100" channel="starz-stz1">
-    <title lang="en">Atomic Blonde</title>
-    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
-  </programme>
-  <programme start="20261215012200 +0100" stop="20261215030100 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261215030100 +0100" stop="20261215040500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261215040500 +0100" stop="20261215054800 +0100" channel="starz-stz1">
-    <title lang="en">Sin City: A Dame To Kill For</title>
-    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
-  </programme>
   <programme start="20261215054800 +0100" stop="20261215072600 +0100" channel="starz-stz1">
     <title lang="en">Alarum</title>
     <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
+  </programme>
+  <programme start="20261215072600 +0100" stop="20261215090400 +0100" channel="starz-stz1">
+    <title lang="en">Splash City</title>
+    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
+  </programme>
+  <programme start="20261215090400 +0100" stop="20261215104600 +0100" channel="starz-stz1">
+    <title lang="en">In The Grey</title>
+    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
+  </programme>
+  <programme start="20261215104600 +0100" stop="20261215124100 +0100" channel="starz-stz1">
+    <title lang="en">The Furious</title>
+    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
+</desc>
+  </programme>
+  <programme start="20261215124100 +0100" stop="20261215150200 +0100" channel="starz-stz1">
+    <title lang="en">Star Wars: The Force Awakens</title>
+    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
+  </programme>
+  <programme start="20261215150200 +0100" stop="20261215163500 +0100" channel="starz-stz1">
+    <title lang="en">Dear Secret Santa</title>
+    <desc lang="en">Mourning the loss of a friend, a woman receives a surprising Christmas card from a secret admirer. </desc>
+  </programme>
+  <programme start="20261215163500 +0100" stop="20261215184500 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261215184500 +0100" stop="20261215202000 +0100" channel="starz-stz1">
+    <title lang="en">Hotel Artemis</title>
+    <desc lang="en">A wounded robber checks into a secret criminal hospital, where a deadly assassin's mission turns the facility into a fight for survival.</desc>
+  </programme>
+  <programme start="20261215202000 +0100" stop="20261215221500 +0100" channel="starz-stz1">
+    <title lang="en">The Furious</title>
+    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
+</desc>
+  </programme>
+  <programme start="20261215221500 +0100" stop="20261215235500 +0100" channel="starz-stz1">
+    <title lang="en">In The Grey</title>
+    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
+  </programme>
+  <programme start="20261215235500 +0100" stop="20261216013000 +0100" channel="starz-stz1">
+    <title lang="en">Splash City</title>
+    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
+  </programme>
+  <programme start="20261216013000 +0100" stop="20261216030000 +0100" channel="starz-stz1">
+    <title lang="en">Must Love Christmas</title>
+    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
+  </programme>
+  <programme start="20261216030000 +0100" stop="20261216051000 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261216051000 +0100" stop="20261216073200 +0100" channel="starz-stz1">
+    <title lang="en">Star Wars: The Force Awakens</title>
+    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
   </programme>
 </tv>
